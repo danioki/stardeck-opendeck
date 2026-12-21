@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+out/
+bridge/pages.json
+bridge/*.log*
+*.streamDeckProfile
